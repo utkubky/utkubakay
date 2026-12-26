@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Utku Bakay portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Utku Bakay, photographer in Ghent. Fashion, portrait and personal series.">
+<style>
+@font-face{font-family:"Dela Gothic One";src:url(dela-gothic-one.woff2);font-display:swap}
+@font-face{font-family:"Familjen Grotesk";src:url(familjen-400.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:"Familjen Grotesk";src:url(familjen-600.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(playfair.woff2);font-display:swap}
+.ph{border:2px dashed;padding:12px 16px;font-size:15px;line-height:1.45;max-width:36em}.ph b{display:block}
+/* One fixed palette, sampled from the photographs, in light and dark mode alike */
+:root{color-scheme:light;--yellow:#feef7c;--orange:#e4641c;--pink:#f59db4;--ink:#101a18;--gut:max(16px,3vw);--big:"Dela Gothic One",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--ink);font:17px/1.5 "Familjen Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{font-family:var(--big);font-weight:400;line-height:1;margin:0}p{margin:0}
+.grain{background-image:url(grain.png);background-size:165px}
+button.photo{display:block;padding:0;border:0;background:none;cursor:zoom-in;width:100%}button.photo img{width:100%}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;background-color:var(--yellow);overflow:hidden}
+nav{position:relative;z-index:4;display:flex;gap:4px 24px;justify-content:flex-end;padding:8px var(--gut)}
+nav a{padding:10px 0;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.stage{position:relative;width:100%;aspect-ratio:3/2;margin-top:6.5vw}
+.stage button{position:absolute;inset:0}
+.stage .base{width:100%;-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+.stage .top{position:absolute;left:0;top:0;width:100%;z-index:3;pointer-events:none}
+h1{position:absolute;z-index:2;left:0;right:0;top:-6.2vw;text-align:center;font-size:14.1vw;line-height:1;color:var(--orange);white-space:nowrap;pointer-events:none}
+@media(max-width:640px){.stage{width:172vw;margin-top:41vw}h1{top:-41vw;right:auto;width:100vw;font-size:24.6vw;line-height:.95;white-space:normal}h1 span{display:block}}
+</style>
+<div id="v-home">
+<header class="grain" id="top">
+  <nav aria-label="Main"><a href="#dize">DIZE</a><a href="#work">Work</a><a href="#about">About</a></nav>
+  <div class="stage">
+    <button class="photo" data-i="0" aria-label="Open the collage full size"><img class="base" src="dize-40.jpg" width="2400" height="1600" alt="Collage on yellow: a woman in platform boots lies on her front while two miniature versions of her run across her back"></button>
+    <h1><span>Utku</span> <span>Bakay</span></h1>
+    <img class="top" src="figure-top.webp" alt="">
+  </div>
+</header>
+
+<main>
+<style>
+#dize{background-color:var(--orange)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.intro div{position:sticky;top:0;align-self:start;display:flex;flex-direction:column;gap:clamp(24px,3vw,48px);padding:clamp(28px,5vw,80px) var(--gut)}
+.intro h2{font-size:clamp(56px,12vw,190px);line-height:.9}
+.intro .lead{font-size:clamp(20px,2.2vw,32px);line-height:1.25;max-width:24em;text-wrap:pretty}
+.intro .note{margin-top:20px;max-width:34em}
+.pair{display:flex}.pair button:first-child{flex:1840 1 0}.pair button:last-child{flex:1717 1 0}
+.track{position:relative;height:clamp(150px,23vw,330px);overflow:hidden}
+.runner{position:absolute;bottom:0;left:0;height:86%;width:60%;will-change:transform}
+.runner img{position:absolute;bottom:0;left:0;height:100%;width:auto;max-width:none}
+.runner img+img{visibility:hidden}.runner.b img{visibility:hidden}.runner.b img+img{visibility:visible}
+@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr)}.intro div{position:static}}
+</style>
+<section id="dize" class="grain">
+  <div class="intro">
+    <div>
+      <h2>DIZE</h2>
+      <section>
+        <p class="lead">An exploration of fashion, motion, and pop-surrealism. Saturated tones, repetition, and texture as visual contrast.</p>
+        <p class="note">Fashion photography, made at LUCA School of Arts.<br>Model, styling and make-up: Dize Ünlü<br>Photography: Utku Bakay</p>
+        <p class="ph note"><b>Placeholder: context, 2 or 3 sentences</b>What you set out to do, how you built the collage, and one choice you’d want an art director to notice.</p>
+      </section>
+    </div>
+    <button class="photo" data-i="1"><img src="dize-02.jpg" width="1500" height="2250" loading="lazy" alt="Seen from above, she crouches in yellow gloves, chin in hand, winking at the camera"></button>
+  </div>
+  <div class="pair">
+    <button class="photo" data-i="2"><img src="dize-01.jpg" width="1500" height="2100" loading="lazy" alt="Standing portrait against orange, yellow-gloved hands fanned out from behind her hips"></button>
+    <button class="photo" data-i="3"><img src="dize-05.jpg" width="1500" height="2250" loading="lazy" alt="The same pose against a darker orange, hands hidden behind her back"></button>
+  </div>
+  <div class="track" aria-hidden="true"><div class="runner"><img src="runner-a.webp" alt=""><img src="runner-b.webp" alt=""></div></div>
+</section>
+
+<style>
+#work{background:var(--ink);color:var(--yellow);padding:clamp(32px,5vw,80px) var(--gut)}
+#work :focus-visible{outline-color:var(--yellow)}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:32px 16px}
+.tiles a{grid-column:span 2;text-decoration:none}.tiles a:nth-child(-n+2){grid-column:span 3}
+.tiles img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tiles a:nth-child(-n+2) img{aspect-ratio:5/4}
+.tiles h3{font-size:clamp(20px,2.4vw,38px);margin-top:12px;line-height:1.15}.tiles span{font-size:15px}
+.tiles a:hover{color:var(--pink)}
+@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}.tiles a{grid-column:auto!important}.tiles a:nth-child(-n+2){grid-column:1/-1!important}}
+</style>
+<section id="work" aria-label="All projects">
+  <div class="tiles">
+    <a href="#les-filles-desir"><img src="lfd-4.jpg" alt="" loading="lazy"><h3>Les Filles Désir</h3><span>2025</span></a>
+    <a href="#identity"><img src="p10.jpg" alt="" loading="lazy"><h3>Identity</h3><span>2024</span></a>
+    <a href="#portraits"><img src="p16.jpg" alt="" loading="lazy"><h3>Portraits</h3></a>
+    <a href="#still-life"><img src="p25.jpg" alt="" loading="lazy"><h3>Still Life</h3></a>
+    <a href="#street"><img src="p36.jpg" alt="" loading="lazy"><h3>Street</h3></a>
+    <a href="#cologne"><img src="p23.jpg" alt="" loading="lazy"><h3>Reportageweek Cologne</h3></a>
+    <a href="#doors"><img src="p01.jpg" alt="" loading="lazy"><h3>Doors</h3></a>
+    <a href="#experiment"><img src="p06.jpg" alt="" loading="lazy"><h3>Experiment</h3></a>
+  </div>
+</section>
+
+<style>
+#about{background-color:var(--pink)}
+.bio{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 6vw;padding:clamp(40px,6vw,96px) var(--gut) 0}
+.bio .say{font-size:clamp(22px,2.9vw,42px);line-height:1.2;text-wrap:pretty}
+.bio address{font-style:normal;font-size:18px}.bio address a{display:block;padding:9px 0;overflow-wrap:anywhere}
+.bio h2{font-size:clamp(28px,3.4vw,48px);margin-bottom:12px}
+footer{background:var(--ink);color:var(--pink);display:flex;justify-content:space-between;gap:16px;padding:16px var(--gut)}
+footer a{padding:4px 0}footer span{padding:4px 0}footer :focus-visible{outline-color:var(--pink)}
+@media(max-width:640px){.bio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="grain">
+  <div class="bio">
+    <p class="say">I’m Utku, a photographer in Ghent. I work in both analog and digital, trained at LUCA School of Arts, and I’m drawn to art direction and curating.</p>
+    <address><h2>Say hello</h2>
+      <a href="mailto:utkubakay0810@outlook.com">utkubakay0810@outlook.com</a>
+      <a href="https://www.instagram.com/utkubaka.y/">Instagram: @utkubaka.y</a>
+    </address>
+    <p class="ph"><b>Placeholder: second paragraph</b>What you’re looking for (roles, exchange, collaborations), when you’re available, and a link to your CV.</p>
+  </div>
+  <div class="track" aria-hidden="true"><div class="runner"><img src="runner-a.webp" alt=""><img src="runner-b.webp" alt=""></div></div>
+</section>
+</main>
+</div>
+
+<style>
+#v-les-filles-desir{background:var(--ink);color:#e9e4d6;padding:0 var(--gut) clamp(48px,7vw,112px)}
+#v-les-filles-desir :focus-visible{outline-color:#e9e4d6}
+#v-les-filles-desir h1,#v-les-filles-desir h2,#v-les-filles-desir blockquote{font-family:"Playfair Display",Georgia,serif;font-weight:400}
+#v-les-filles-desir nav{justify-content:space-between;padding-inline:0}
+.open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+#v-les-filles-desir .open h1{position:static;width:auto;text-align:left;font-size:clamp(52px,9.5vw,150px);line-height:.98;color:inherit;white-space:normal}
+.open p{margin-top:24px;font-size:20px;max-width:26em}
+#v-les-filles-desir blockquote{margin:clamp(64px,11vw,170px) auto;font-size:clamp(26px,3.8vw,54px);line-height:1.25;max-width:19em;text-align:center;text-wrap:balance}
+.hang{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,2vw,28px);align-items:start}
+.hang .a{grid-column:4/10}.hang .b{grid-column:1/7}.hang .c{grid-column:7/13;margin-top:18vw}.hang .d{grid-column:5/10}
+.words{max-width:34em;margin:clamp(56px,9vw,128px) auto;display:grid;gap:20px;font-size:19px}
+#v-les-filles-desir h2{font-size:clamp(30px,4vw,56px);line-height:1.1}
+.guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,28px);margin:28px 0}
+.credits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 6vw;margin-top:clamp(48px,7vw,96px);border-top:1px solid;padding-top:24px}
+.credits a{display:inline-block;padding:6px 0}
+@media(max-width:640px){.open,.credits{grid-template-columns:minmax(0,1fr)}.hang>*{grid-column:1/-1!important;margin-top:0!important}.guide{grid-template-columns:repeat(2,minmax(0,1fr))}#v-les-filles-desir h1{top:auto}#v-les-filles-desir h1 span{display:inline}}
+</style>
+<main id="v-les-filles-desir" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="open">
+    <div>
+      <h1>Les Filles Désir</h1>
+      <p>How femininity appears in imagery: as suggestion, as body, as direction.</p>
+      <p>2025, LUCA School of Arts</p>
+    </div>
+    <button class="photo" data-i="0"><img src="lfd-2.jpg" width="1500" height="2249" alt="Seen from the street, a woman in a black open-backed dress stands on a balcony in front of a warmly lit room"></button>
+  </div>
+  <div class="words">
+    <h2>Where it started</h2>
+    <p>I explore how moments of loneliness can take visual form during a disruptive event of personal upheaval.</p>
+    <p>This is not a linear story but a collection of snapshots in which, as a person, you briefly find nothing to hold on to. For a moment you lose your grip on yourself and the world around you. The loneliness I mean is emotional emptiness, identity confusion, estrangement from yourself: moments when you are completely off balance.</p>
+    <p>Yet in those vulnerable, lonely moments you can recognise something universal in yourself. In that loneliness you think: “I am not alone in this feeling.” That is what makes my series, together with the work of the other photographers, so powerful and complementary. They give recognition and acknowledgement to what so many find hard to put into words.</p>
+  </div>
+  <blockquote>“She is the subject, even when she presents herself as an object.”</blockquote>
+  <div class="hang">
+    <button class="photo a" data-i="1"><img src="lfd-1.jpg" width="1500" height="2250" loading="lazy" alt="A woman in a white top looks at her own reflection in a small mirror, a hand against her forehead"></button>
+    <button class="photo b" data-i="2"><img src="lfd-3.jpg" width="1500" height="2249" loading="lazy" alt="A woman in a short black slip and heels sits on a staircase, her face out of frame"></button>
+    <button class="photo c" data-i="3"><img src="lfd-4.jpg" width="1500" height="2250" loading="lazy" alt="Candles and a red heart-shaped dish beside a round mirror"></button>
+  </div>
+  <div class="words">
+    <p>Les Filles Désir investigates how femininity appears in imagery: as suggestion, as body, as direction. Female passivity is separated here from submission. The woman is not an object of desire but its maker, balancing between vulnerability and control, reflection and autonomy.</p>
+    <p>My own images complement the other photographers’ work, in form or in content, filtered through mirrors, shadows and a soft darkness.</p>
+    <p class="ph"><b>Placeholder: your process, about 100 words</b>Who you photographed and where, how you directed her, why this light and these muted colours, and why some frames hold only objects.</p>
+  </div>
+  <div class="hang"><button class="photo d" data-i="4"><img src="lfd-5.jpg" width="1500" height="2250" loading="lazy" alt="Make-up and brushes scattered on a white towel, a figure blurred behind them"></button></div>
+  <div class="words">
+    <h2>The gallery guide</h2>
+    <p>Utku Bakay (2001) is a Turkish-Belgian photographer from Ghent. His work focuses on self-image, physicality and performativity in relation to femininity. It is sensory, intimate and introspective, drawn to moments of touch, reflection and inner theatre.</p>
+    <p>As the only male photographer, he approaches this theme from a position that is as personal as it is an outsider’s. Growing up in a female household, and as a gay man who often identified with femininity, the camera became an instrument for him to explore female codes of performativity and to question his own place among them.</p>
+    <p class="ph"><b>Placeholder: your role, 2 or 3 sentences</b>What you wrote and designed yourself, and whether the show was actually installed.</p>
+  </div>
+  <div class="guide">
+    <button class="photo" data-i="5"><img src="guide-1.jpg" width="816" height="1158" loading="lazy" alt="Guide cover: the title Les filles désir over the candle photograph, with the four artists’ names"></button>
+    <button class="photo" data-i="6"><img src="guide-2.jpg" width="816" height="1158" loading="lazy" alt="Guide page with the opening quote and introduction, in Dutch"></button>
+    <button class="photo" data-i="7"><img src="guide-3.jpg" width="816" height="1158" loading="lazy" alt="Guide page introducing the four photographers, in Dutch"></button>
+  </div>
+  <div class="words">
+    <h2>In conversation with</h2>
+    <p><b>Francesca Woodman</b> (1958–1981), American. Introspective black-and-white images using her own body, with blur, movement and fragmentation. Her fading self-images reflect a longing to disappear.</p>
+    <p><b>Demi Cauwenbergh</b> (1998), Belgian, from Mechelen. Conceptual self-portraits, often about femininity and fragility, playing on the ambiguity between innocence and sensuality.</p>
+    <p><b>Laura Makabresku</b> (1987), Polish. A dreamlike, quiet language of myth, fairy tale and religious symbol, with a soft atmosphere around vulnerability.</p>
+    <p><b>Elizaveta Porodina</b>. Dreamlike images that here show an inner despondency.</p>
+    <p><b>Ren Hang</b>. Composition, staging and colour that make upheaval almost physically tangible.</p>
+  </div>
+  <div class="credits">
+    <p>Photography: Utku Bakay</p>
+    <p class="ph"><b>Placeholder: credits</b>Styling, make-up, location.</p>
+    <p><a href="#identity">Next project: Identity</a></p>
+  </div>
+</main>
+<style>
+.project{background:var(--bg);color:var(--fg);padding:0 var(--gut) clamp(48px,7vw,112px)}
+.project :focus-visible,#v-les-filles-desir :focus-visible{outline-color:currentColor}
+.project nav{justify-content:space-between;padding-inline:0}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 6vw;align-items:end;padding:clamp(32px,8vw,120px) 0 clamp(32px,5vw,72px)}
+.head div{display:grid;gap:16px}.head .lead{font-size:clamp(20px,2vw,28px);line-height:1.3}
+.project h1{font-size:clamp(46px,8vw,128px);line-height:1;overflow-wrap:break-word;position:static;width:auto;text-align:left;color:inherit;white-space:normal}
+.serif h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(40px,6.4vw,112px)}.loud h1{font-family:var(--big);font-size:clamp(40px,5.6vw,100px)}
+.row{display:flex;gap:clamp(8px,1.6vw,24px);align-items:flex-start;max-width:calc(90vh * var(--sum));margin:0 auto clamp(8px,1.6vw,24px)}
+.row button{flex:var(--r) 1 0}
+.next{margin-top:48px;font-size:20px}.next a{display:inline-block;padding:8px 0}
+@media(max-width:640px){.head{grid-template-columns:minmax(0,1fr)}.project h1{font-size:clamp(34px,13vw,60px)}.row{flex-direction:column}.row button{flex:none}.row.quad{flex-direction:row;flex-wrap:wrap}.row.quad button{flex:0 0 calc(50% - 4px)}}
+</style>
+<main class="project serif" id="v-identity" style="--bg:#1c2421;--fg:#dde0d4" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Identity</h1><div>
+<p class="lead">An introspective story about identity and self-image. A series of self-portraits.</p>
+<p>2024, LUCA School of Arts<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: your process, about 100 words</b>Where you were when you started the series, how you directed yourself, and why these rooms and this green light.</p></div></div>
+  <div class="row" style="--sum:1.400"><button class="photo" data-i="0" style="--r:1.400"><img src="p10.jpg" width="1800" height="1286" loading="lazy" alt="Two faces lying close together with eyes closed, a hand raised between them"></button></div>
+  <div class="row" style="--sum:1.514"><button class="photo" data-i="1" style="--r:0.800"><img src="p09.jpg" width="1440" height="1800" loading="lazy" alt="Shirtless self-portrait, arms stretched up to the top of a doorframe"></button><button class="photo" data-i="2" style="--r:0.714"><img src="p12.jpg" width="1286" height="1800" loading="lazy" alt="Self-portrait from behind, standing in dim light"></button></div>
+  <div class="row" style="--sum:1.400"><button class="photo" data-i="3" style="--r:1.400"><img src="p11.jpg" width="1800" height="1286" loading="lazy" alt="Self-portrait half hidden inside a white bathtub"></button></div>
+  <p class="next"><a href="#portraits">Next project: Portraits</a></p>
+</main>
+<main class="project serif" id="v-portraits" style="--bg:#ecebe8;--fg:#161616" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Portraits</h1><div>
+<p class="lead">A series of portraits capturing moments of personality, emotion, and presence. Light, gaze, and posture as expression.</p>
+<p>Analog and digital<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: credits and context</b>Who is in the pictures, when and where you made them, and which were shot on film.</p></div></div>
+  <div class="row" style="--sum:1.500"><button class="photo" data-i="0" style="--r:1.500"><img src="p16.jpg" width="1800" height="1200" loading="lazy" alt="A woman holds a white wall telephone, its coiled cord crossing the frame"></button></div>
+  <div class="row" style="--sum:2.500"><button class="photo" data-i="1" style="--r:1.000"><img src="p13.jpg" width="1800" height="1800" loading="lazy" alt="Black and white head and shoulders portrait, looking over her shoulder"></button><button class="photo" data-i="2" style="--r:1.500"><img src="p14.jpg" width="1800" height="1200" loading="lazy" alt="Close portrait of a woman on the phone in low green light"></button></div>
+  <div class="row" style="--sum:2.167"><button class="photo" data-i="3" style="--r:0.667"><img src="p15.jpg" width="1200" height="1800" loading="lazy" alt="Black and white portrait of a woman in a fur hat, leaning to one side"></button><button class="photo" data-i="4" style="--r:1.500"><img src="p17.jpg" width="1800" height="1200" loading="lazy" alt="Black and white portrait of a woman in a fur hat resting her elbows on a railing"></button></div>
+  <p class="next"><a href="#still-life">Next project: Still Life</a></p>
+</main>
+<main class="project serif" id="v-still-life" style="--bg:#060606;--fg:#f1eee8" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Still Life</h1><div>
+<p class="lead">A series of still lifes in which I explore light, form, and texture. Captured in the studio.</p>
+<p>Studio<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: lighting notes</b>One or two sentences per set: the perfume, the tulip, the rose, the coffee. What changed between the frames.</p></div></div>
+  <div class="row" style="--sum:1.550"><button class="photo" data-i="0" style="--r:0.800"><img src="p25.jpg" width="1440" height="1800" loading="lazy" alt="Perfume bottle with blackberries and small white flowers on a mirrored black surface"></button><button class="photo" data-i="1" style="--r:0.750"><img src="p31.jpg" width="1350" height="1800" loading="lazy" alt="A hand pours milk into a cup beside a bag of filter coffee"></button></div>
+  <div class="row quad" style="--sum:4.000"><button class="photo" data-i="2" style="--r:1.000"><img src="p26.jpg" width="1800" height="1800" loading="lazy" alt="Yellow and red tulip seen from above on black"></button><button class="photo" data-i="3" style="--r:1.000"><img src="p27.jpg" width="1800" height="1800" loading="lazy" alt="The tulip under red light"></button><button class="photo" data-i="4" style="--r:1.000"><img src="p28.jpg" width="1800" height="1800" loading="lazy" alt="The tulip under cool light"></button><button class="photo" data-i="5" style="--r:1.000"><img src="p29.jpg" width="1800" height="1800" loading="lazy" alt="The tulip against speckled blue"></button></div>
+  <div class="row" style="--sum:1.333"><button class="photo" data-i="6" style="--r:1.333"><img src="p30.jpg" width="1800" height="1350" loading="lazy" alt="Blueberries and a glass of water on weathered wood"></button></div>
+  <div class="row quad" style="--sum:4.000"><button class="photo" data-i="7" style="--r:1.000"><img src="p32.jpg" width="1800" height="1800" loading="lazy" alt="Rose in silhouette against blue"></button><button class="photo" data-i="8" style="--r:1.000"><img src="p33.jpg" width="1800" height="1800" loading="lazy" alt="Lit rose crossed by a streak of orange light"></button><button class="photo" data-i="9" style="--r:1.000"><img src="p34.jpg" width="1800" height="1800" loading="lazy" alt="Rose lit from the side on black"></button><button class="photo" data-i="10" style="--r:1.000"><img src="p35.jpg" width="1800" height="1800" loading="lazy" alt="Rose behind drops of water on blue"></button></div>
+  <p class="next"><a href="#street">Next project: Street</a></p>
+</main>
+<main class="project loud" id="v-street" style="--bg:#cbd9e6;--fg:#18212d" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Street</h1><div>
+<p class="lead">A combination of digital and analog photographs in which I capture the accidental, the fleeting, and the real moments of everyday life.</p>
+<p>Brussels and beyond<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: places and dates</b>Where each group was made and on which camera.</p></div></div>
+  <div class="row" style="--sum:2.000"><button class="photo" data-i="0" style="--r:0.667"><img src="p36.jpg" width="1200" height="1800" loading="lazy" alt="Shadow of a street sign across a yellow wall and wooden door"></button><button class="photo" data-i="1" style="--r:0.667"><img src="p37.jpg" width="1200" height="1800" loading="lazy" alt="Brick gables in low sun"></button><button class="photo" data-i="2" style="--r:0.667"><img src="p38.jpg" width="1200" height="1800" loading="lazy" alt="Church windows and buttresses half in shadow"></button></div>
+  <div class="row" style="--sum:2.003"><button class="photo" data-i="3" style="--r:0.668"><img src="p39.jpg" width="1202" height="1800" loading="lazy" alt="Parked cars along a road with apartment blocks behind"></button><button class="photo" data-i="4" style="--r:0.668"><img src="p40.jpg" width="1202" height="1800" loading="lazy" alt="Blossoming tree on a residential street"></button><button class="photo" data-i="5" style="--r:0.668"><img src="p41.jpg" width="1202" height="1800" loading="lazy" alt="Path through bare birch trees"></button></div>
+  <div class="row" style="--sum:1.335"><button class="photo" data-i="6" style="--r:0.668"><img src="p42.jpg" width="1202" height="1800" loading="lazy" alt="Two small figures on a grassy ridge under large clouds"></button><button class="photo" data-i="7" style="--r:0.667"><img src="p43.jpg" width="1201" height="1800" loading="lazy" alt="Power pylon above winter shrubs"></button></div>
+  <p class="next"><a href="#cologne">Next project: Reportageweek Cologne</a></p>
+</main>
+<main class="project serif" id="v-cologne" style="--bg:#2b1e13;--fg:#f4ddaa" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Reportageweek Cologne</h1><div>
+<p class="lead">A documentary series of a coffee bar in Cologne.</p>
+<p>Documentary<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: the story</b>When the reportage week was, what drew you to this bar, and who you met there.</p></div></div>
+  <div class="row" style="--sum:2.000"><button class="photo" data-i="0" style="--r:0.667"><img src="p18.jpg" width="1200" height="1800" loading="lazy" alt="Lit sign reading meinstein coffee on a grey building"></button><button class="photo" data-i="1" style="--r:0.667"><img src="p19.jpg" width="1200" height="1800" loading="lazy" alt="Two baristas at work behind the counter"></button><button class="photo" data-i="2" style="--r:0.667"><img src="p20.jpg" width="1200" height="1800" loading="lazy" alt="Milk poured into a cup of coffee"></button></div>
+  <div class="row" style="--sum:1.500"><button class="photo" data-i="3" style="--r:1.500"><img src="p23.jpg" width="1800" height="1200" loading="lazy" alt="Two glasses of filter coffee on a wooden tray, seen from above"></button></div>
+  <div class="row" style="--sum:2.000"><button class="photo" data-i="4" style="--r:0.667"><img src="p21.jpg" width="1200" height="1800" loading="lazy" alt="A man leans in the doorway beside a chalkboard sign"></button><button class="photo" data-i="5" style="--r:0.667"><img src="p22.jpg" width="1200" height="1800" loading="lazy" alt="Glass jug of coffee under a warm lamp"></button><button class="photo" data-i="6" style="--r:0.667"><img src="p24.jpg" width="1200" height="1800" loading="lazy" alt="Customers queue at the pastry counter"></button></div>
+  <p class="next"><a href="#doors">Next project: Doors</a></p>
+</main>
+<main class="project loud" id="v-doors" style="--bg:#e8dcc9;--fg:#40201a" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Doors</h1><div>
+<p>Series of three<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: introduction, 1 or 2 sentences</b>Why doors, where you found these three, and what links them.</p></div></div>
+  <div class="row" style="--sum:2.000"><button class="photo" data-i="0" style="--r:0.667"><img src="p00.jpg" width="1200" height="1800" loading="lazy" alt="Weathered blue door in a brick arch with a terracotta pot"></button><button class="photo" data-i="1" style="--r:0.667"><img src="p01.jpg" width="1200" height="1800" loading="lazy" alt="Pale green door with a round window"></button><button class="photo" data-i="2" style="--r:0.667"><img src="p02.jpg" width="1200" height="1800" loading="lazy" alt="Red door with a bicycle leaning beside it"></button></div>
+  <p class="next"><a href="#experiment">Next project: Experiment</a></p>
+</main>
+<main class="project loud" id="v-experiment" style="--bg:#e2ee58;--fg:#17190a" hidden>
+  <nav aria-label="Project"><a href="#work">All work</a><a href="#about">About</a></nav>
+  <div class="head"><h1>Experiment</h1><div>
+<p class="lead">A collection of my experiments. Images in which I explore my boundaries, play with the unconscious, and use the body as a form of expression.</p>
+<p>Contains nudity<br>Photography: Utku Bakay</p><p class="ph"><b>Placeholder: notes per work</b>A line each on Prayer, Thuisloos and the other two: technique and what you were testing.</p></div></div>
+  <div class="row" style="--sum:0.800"><button class="photo" data-i="0" style="--r:0.800"><img src="p03.jpg" width="1440" height="1800" loading="lazy" alt="Prayer: a blurred long exposure of a figure moving on a bed"></button></div>
+  <div class="row" style="--sum:2.000"><button class="photo" data-i="1" style="--r:1.000"><img src="p04.jpg" width="1302" height="1302" loading="lazy" alt="Thuisloos: self-portrait in a round mirror, the room pushed to acid yellow"></button><button class="photo" data-i="2" style="--r:1.000"><img src="p06.jpg" width="1800" height="1800" loading="lazy" alt="Thuisloos: a camcorder screen showing a close-up of an eye"></button></div>
+  <div class="row" style="--sum:2.000"><button class="photo" data-i="3" style="--r:1.000"><img src="p07.jpg" width="1800" height="1800" loading="lazy" alt="Close-up of a mouth biting a strawberry"></button><button class="photo" data-i="4" style="--r:1.000"><img src="p08.jpg" width="1080" height="1080" loading="lazy" alt="A face dissolved into coloured digital noise"></button></div>
+  <p class="next"><a href="#les-filles-desir">Next project: Les Filles Désir</a></p>
+</main>
+<footer><span>© Utku Bakay</span><a href="#top" id="up">Back to top</a></footer>
+
+<style>
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--ink);color:var(--yellow)}
+.reel{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;padding:60px 12px 12px;scroll-snap-align:center}
+.bar{position:absolute;inset:0 0 auto;display:flex;gap:8px;padding:8px 12px;z-index:1}
+.bar button{font:600 16px "Familjen Grotesk",sans-serif;min-height:44px;padding:0 14px;border:0;background:none;color:inherit;cursor:pointer}
+.bar button:hover{background:var(--yellow);color:var(--ink)}.bar button:last-child{margin-left:auto}dialog :focus-visible{outline-color:var(--yellow)}
+</style>
+<dialog id="viewer" aria-label="Photo viewer">
+  <div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="reel" id="reel"></div>
+</dialog>
+
+<script>
+{
+  // Runners: position follows the scroll, and the two poses alternate like stop-motion.
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const tracks = [...document.querySelectorAll('.track')].map(t => ({t, r: t.querySelector('.runner')}));
+  let queued = false;
+  const move = () => {
+    queued = false;
+    for (const {t, r} of tracks) {
+      const box = t.getBoundingClientRect(), vh = innerHeight;
+      if (!box.height) continue;
+      // The last track can't scroll past the top, so its run ends when the page does.
+      const left = document.documentElement.scrollHeight - innerHeight - scrollY;
+      const end = Math.max(-box.height, box.top - left), p = Math.min(1, Math.max(0, (vh - box.top) / (vh - end)));
+      const last = end > -box.height, w = box.height * .55;
+      const from = box.width, to = last ? box.width * .12 : -w;
+      const x = still.matches ? box.width * .6 : from + (to - from) * p;
+      r.style.transform = `translateX(${x}px)`;
+      r.classList.toggle('b', !still.matches && Math.floor(x / (box.height * .28)) % 2 !== 0);
+    }
+  };
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(move); } };
+  addEventListener('scroll', ask, {passive: true}); addEventListener('resize', ask); addEventListener('load', ask); move();
+
+  // Photo viewer: pages through the photos of the project that was clicked.
+  const $ = id => document.getElementById(id), viewer = $('viewer'), reel = $('reel');
+  let count = 0;
+  const go = (i, smooth) => reel.scrollTo({left: i * reel.clientWidth, behavior: smooth && !still.matches ? 'smooth' : 'instant'});
+  const step = d => go(Math.min(count - 1, Math.max(0, Math.round(reel.scrollLeft / reel.clientWidth) + d)), true);
+  const views = [...document.querySelectorAll('#v-home, main[id^="v-"]')];
+  for (const view of views) {
+    const set = [...view.querySelectorAll('button.photo')].sort((a, b) => a.dataset.i - b.dataset.i);
+    set.forEach((btn, n) => btn.addEventListener('click', () => {
+      reel.replaceChildren(...set.map(x => { const i = x.querySelector('img'), c = new Image(); c.src = i.getAttribute('src'); c.alt = i.alt; return c; }));
+      count = set.length; viewer.showModal(); go(n);
+    }));
+  }
+  // One file, several views, chosen by the address.
+  const route = () => {
+    const project = document.getElementById('v-' + location.hash.slice(1));
+    const shown = project && project.id !== 'v-home' ? project : $('v-home');
+    views.forEach(v => v.hidden = v !== shown);
+    const target = shown === $('v-home') && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView({behavior: 'instant'}); else scrollTo({top: 0, behavior: 'instant'});
+    document.title = shown === $('v-home') ? 'Utku Bakay portfolio' : shown.querySelector('h1').textContent + ' | Utku Bakay';
+    ask();
+  };
+  addEventListener('hashchange', route); if (location.hash) route();
+  $('up').onclick = e => { e.preventDefault(); scrollTo({top: 0}); };
+  $('prev').onclick = () => step(-1); $('next').onclick = () => step(1); $('close').onclick = () => viewer.close();
+  viewer.addEventListener('keydown', e => { const d = {ArrowLeft: -1, ArrowRight: 1}[e.key]; if (d) { e.preventDefault(); step(d); } });
+}
+</script>
+</body>
+</html>
