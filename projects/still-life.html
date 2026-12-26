@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Still Life | Utku Bakay</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A series of still lifes in which I explore light, form, and texture. Captured in the studio.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="project serif" id="still-life" style="--bg:#060606;--fg:#f1eee8">
+  <nav aria-label="Project"><a href="../index.html#work">All work</a><a href="../index.html#about">About</a></nav>
+  <div class="head">
+    <h1>Still Life</h1>
+    <div>
+      <p class="lead">A series of still lifes in which I explore light, form, and texture. Captured in the studio.</p>
+      <p>Studio<br>Photography: Utku Bakay</p>
+      <!-- TODO: lighting notes. One or two sentences per set: the perfume, the tulip, the rose, the coffee. What changed between the frames. -->
+    </div>
+  </div>
+  <div class="row" style="--sum:1.550">
+    <button class="photo" style="--r:0.800">
+      <img src="../images/still-life/still-life-1.jpg" width="1440" height="1800" loading="lazy" alt="Perfume bottle with blackberries and small white flowers on a mirrored black surface">
+    </button>
+    <button class="photo" style="--r:0.750">
+      <img src="../images/still-life/still-life-2.jpg" width="1350" height="1800" loading="lazy" alt="A hand pours milk into a cup beside a bag of filter coffee">
+    </button>
+  </div>
+  <div class="row quad" style="--sum:4.000">
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-3.jpg" width="1800" height="1800" loading="lazy" alt="Yellow and red tulip seen from above on black">
+    </button>
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-4.jpg" width="1800" height="1800" loading="lazy" alt="The tulip under red light">
+    </button>
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-5.jpg" width="1800" height="1800" loading="lazy" alt="The tulip under cool light">
+    </button>
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-6.jpg" width="1800" height="1800" loading="lazy" alt="The tulip against speckled blue">
+    </button>
+  </div>
+  <div class="row" style="--sum:1.333">
+    <button class="photo" style="--r:1.333">
+      <img src="../images/still-life/still-life-7.jpg" width="1800" height="1350" loading="lazy" alt="Blueberries and a glass of water on weathered wood">
+    </button>
+  </div>
+  <div class="row quad" style="--sum:4.000">
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-8.jpg" width="1800" height="1800" loading="lazy" alt="Rose in silhouette against blue">
+    </button>
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-9.jpg" width="1800" height="1800" loading="lazy" alt="Lit rose crossed by a streak of orange light">
+    </button>
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-10.jpg" width="1800" height="1800" loading="lazy" alt="Rose lit from the side on black">
+    </button>
+    <button class="photo" style="--r:1.000">
+      <img src="../images/still-life/still-life-11.jpg" width="1800" height="1800" loading="lazy" alt="Rose behind drops of water on blue">
+    </button>
+  </div>
+  <p class="next"><a href="street.html">Next project: Street</a></p>
+</main>
+
+<footer><span>© Utku Bakay</span><a href="#top">Back to top</a></footer>
+
+<!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
+<dialog id="viewer" aria-label="Photo viewer">
+  <div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="reel" id="reel"></div>
+</dialog>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
