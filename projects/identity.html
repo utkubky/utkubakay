@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Identity | Utku Bakay</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An introspective story about identity and self-image. A series of self-portraits.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="project serif" id="identity" style="--bg:#1c2421;--fg:#dde0d4">
+  <nav aria-label="Project"><a href="../index.html#work">All work</a><a href="../index.html#about">About</a></nav>
+  <div class="head">
+    <h1>Identity</h1>
+    <div>
+      <p class="lead">An introspective story about identity and self-image. A series of self-portraits.</p>
+      <p>2024, LUCA School of Arts<br>Photography: Utku Bakay</p>
+      <!-- TODO: your process, about 100 words. Where you were when you started the series, how you directed yourself, and why these rooms and this green light. -->
+    </div>
+  </div>
+  <div class="row" style="--sum:1.400">
+    <button class="photo" style="--r:1.400">
+      <img src="../images/identity/identity-1.jpg" width="1800" height="1286" loading="lazy" alt="Two faces lying close together with eyes closed, a hand raised between them">
+    </button>
+  </div>
+  <div class="row" style="--sum:1.514">
+    <button class="photo" style="--r:0.800">
+      <img src="../images/identity/identity-2.jpg" width="1440" height="1800" loading="lazy" alt="Shirtless self-portrait, arms stretched up to the top of a doorframe">
+    </button>
+    <button class="photo" style="--r:0.714">
+      <img src="../images/identity/identity-3.jpg" width="1286" height="1800" loading="lazy" alt="Self-portrait from behind, standing in dim light">
+    </button>
+  </div>
+  <div class="row" style="--sum:1.400">
+    <button class="photo" style="--r:1.400">
+      <img src="../images/identity/identity-4.jpg" width="1800" height="1286" loading="lazy" alt="Self-portrait half hidden inside a white bathtub">
+    </button>
+  </div>
+  <p class="next"><a href="portraits.html">Next project: Portraits</a></p>
+</main>
+
+<footer><span>© Utku Bakay</span><a href="#top">Back to top</a></footer>
+
+<!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
+<dialog id="viewer" aria-label="Photo viewer">
+  <div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="reel" id="reel"></div>
+</dialog>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

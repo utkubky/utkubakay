@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Portraits | Utku Bakay</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A series of portraits capturing moments of personality, emotion, and presence. Light, gaze, and posture as expression.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="project serif" id="portraits" style="--bg:#ecebe8;--fg:#161616">
+  <nav aria-label="Project"><a href="../index.html#work">All work</a><a href="../index.html#about">About</a></nav>
+  <div class="head">
+    <h1>Portraits</h1>
+    <div>
+      <p class="lead">A series of portraits capturing moments of personality, emotion, and presence. Light, gaze, and posture as expression.</p>
+      <p>Analog and digital<br>Photography: Utku Bakay</p>
+      <!-- TODO: credits and context. Who is in the pictures, when and where you made them, and which were shot on film. -->
+    </div>
+  </div>
+  <div class="row" style="--sum:1.500">
+    <button class="photo" style="--r:1.500">
+      <img src="../images/portraits/portraits-1.jpg" width="1800" height="1200" loading="lazy" alt="A woman holds a white wall telephone, its coiled cord crossing the frame">
+    </button>
+  </div>
+  <div class="row" style="--sum:2.500">
+    <button class="photo" style="--r:1.000">
+      <img src="../images/portraits/portraits-2.jpg" width="1800" height="1800" loading="lazy" alt="Black and white head and shoulders portrait, looking over her shoulder">
+    </button>
+    <button class="photo" style="--r:1.500">
+      <img src="../images/portraits/portraits-3.jpg" width="1800" height="1200" loading="lazy" alt="Close portrait of a woman on the phone in low green light">
+    </button>
+  </div>
+  <div class="row" style="--sum:2.167">
+    <button class="photo" style="--r:0.667">
+      <img src="../images/portraits/portraits-4.jpg" width="1200" height="1800" loading="lazy" alt="Black and white portrait of a woman in a fur hat, leaning to one side">
+    </button>
+    <button class="photo" style="--r:1.500">
+      <img src="../images/portraits/portraits-5.jpg" width="1800" height="1200" loading="lazy" alt="Black and white portrait of a woman in a fur hat resting her elbows on a railing">
+    </button>
+  </div>
+  <p class="next"><a href="still-life.html">Next project: Still Life</a></p>
+</main>
+
+<footer><span>© Utku Bakay</span><a href="#top">Back to top</a></footer>
+
+<!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
+<dialog id="viewer" aria-label="Photo viewer">
+  <div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="reel" id="reel"></div>
+</dialog>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
