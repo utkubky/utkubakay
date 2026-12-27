@@ -230,7 +230,7 @@ h1 {
 .name-row {
   display: flex;
   gap: 6vw;
-  margin: 0 0 -0.6vw -9vw;
+  margin: 0 0 calc(var(--name) * 0.012) -9vw;
 }
 .name-row:nth-child(2) {
   margin-left: -30vw;
