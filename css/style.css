@@ -201,6 +201,9 @@ h1 {
   font-size: clamp(56px, 12vw, 190px);
   line-height: 0.9;
 }
+.intro h2 img {
+  width: clamp(260px, 38vw, 620px);
+}
 .intro .lead {
   font-size: clamp(20px, 2.2vw, 32px);
   line-height: 1.25;
@@ -220,20 +223,31 @@ h1 {
 .pair button:last-child {
   flex: 1717 1 0;
 }
-/* The lettering: three rows running off the edges, with the running figure below */
+/* The lettering: three rows sliding in turn left and right, with the running figure below */
 .names {
   --name: 52vw; /* width of one name */
+  --space: 6vw; /* space between two names */
+  --speed: 24s; /* time a row takes to move one name along: higher is slower */
   background-color: var(--yellow);
   overflow: hidden;
   padding-top: 3vw;
 }
 .name-row {
   display: flex;
-  gap: 6vw;
+  gap: var(--space);
+  width: max-content;
   margin: 0 0 calc(var(--name) * 0.012) -9vw;
+  animation: slide var(--speed) linear infinite;
 }
 .name-row:nth-child(2) {
   margin-left: -30vw;
+  animation-direction: reverse;
+}
+/* Moves exactly one name along, so the loop has no visible jump */
+@keyframes slide {
+  to {
+    transform: translateX(calc(-1 * (var(--name) + var(--space))));
+  }
 }
 .name-row img {
   flex: none;
@@ -243,6 +257,7 @@ h1 {
 @media (max-width: 640px) {
   .names {
     --name: 84vw;
+    --speed: 16s;
   }
 }
 .track {
