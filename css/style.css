@@ -220,25 +220,29 @@ h1 {
 .pair button:last-child {
   flex: 1717 1 0;
 }
-/* The lettering poster: text on the left, poster on the right */
-.poster {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 24px;
-  align-items: center;
-  padding: clamp(28px, 5vw, 80px) var(--gut) 0;
+/* The lettering: three rows running off the edges, with the running figure below */
+.names {
+  --name: 52vw; /* width of one name */
+  background-color: var(--yellow);
+  overflow: hidden;
+  padding-top: 3vw;
 }
-.poster p {
-  font-size: clamp(20px, 2.2vw, 32px);
-  line-height: 1.25;
-  max-width: 20em;
+.name-row {
+  display: flex;
+  gap: 6vw;
+  margin: 0 0 -0.6vw -9vw;
 }
-.poster button {
-  max-width: 560px;
+.name-row:nth-child(2) {
+  margin-left: -30vw;
+}
+.name-row img {
+  flex: none;
+  width: var(--name);
+  max-width: none;
 }
 @media (max-width: 640px) {
-  .poster {
-    grid-template-columns: minmax(0, 1fr);
+  .names {
+    --name: 84vw;
   }
 }
 .track {
