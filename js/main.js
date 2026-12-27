@@ -1,4 +1,4 @@
-// Shared by every page. Does three things: old links, the running figures, the photo viewer.
+// Shared by every page. Does four things: old links, the running figures, the photo viewer, protecting photos.
 
 const stillMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -91,3 +91,13 @@ viewer.addEventListener('keydown', event => {
   const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key];
   if (direction) { event.preventDefault(); step(direction); }
 });
+
+
+// 4. Protecting photos. Blocks the right-click menu and dragging on images.
+// This discourages saving; it can't stop screenshots or someone technical.
+
+for (const type of ['contextmenu', 'dragstart']) {
+  document.addEventListener(type, event => {
+    if (event.target.closest('img, button.photo, #reel')) event.preventDefault();
+  });
+}

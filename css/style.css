@@ -55,6 +55,13 @@ img {
   max-width: 100%;
   height: auto;
 }
+/* Makes photos harder to save: no selecting, dragging or long-press menu */
+img {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
 a {
   color: inherit;
   text-underline-offset: 0.2em;

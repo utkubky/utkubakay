@@ -31,7 +31,7 @@ Search the files for `TODO`. Each one is a note to yourself between `<!--` and `
 
 ## Replacing a photo
 
-Save the new photo over the old one with exactly the same file name. If its shape is different, also update `width`, `height` and `--r` (see below).
+Save the new photo over the old one with exactly the same file name. Browsers may keep showing the old photo for a while; to avoid that, add `?v=2` after the file name in the HTML (`street-1.jpg?v=2`), and raise the number each time. If its shape is different, also update `width`, `height` and `--r` (see below).
 
 Export photos as JPG, about 1800 pixels on the longest side.
 
