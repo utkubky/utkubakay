@@ -220,6 +220,27 @@ h1 {
 .pair button:last-child {
   flex: 1717 1 0;
 }
+/* The lettering poster: text on the left, poster on the right */
+.poster {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: clamp(28px, 5vw, 80px) var(--gut) 0;
+}
+.poster p {
+  font-size: clamp(20px, 2.2vw, 32px);
+  line-height: 1.25;
+  max-width: 20em;
+}
+.poster button {
+  max-width: 560px;
+}
+@media (max-width: 640px) {
+  .poster {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .track {
   position: relative;
   height: clamp(150px, 23vw, 330px);
