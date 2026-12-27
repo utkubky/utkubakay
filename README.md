@@ -38,6 +38,7 @@ Export photos as JPG, about 1800 pixels on the longest side.
 ## Adding a photo
 
 1. Put it in the project's folder, for example `images/street/street-9.jpg`.
+   Give the file its final name before you upload it. Renaming a large photo on GitHub can leave you with an empty file.
 2. In `projects/street.html`, copy a row and change it:
 
 ```html
