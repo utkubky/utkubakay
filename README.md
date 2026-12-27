@@ -10,6 +10,7 @@ Plain HTML and CSS with a little JavaScript. Nothing to install or build: change
 | A project's text or photos | `projects/`, one file per project |
 | Colours, fonts, spacing | `css/style.css`, main colours are at the top under `:root` |
 | Photos | `images/`, one folder per project |
+| The "Dize Ünlü" lettering | `images/dize/dize-unlu.svg` for the colour, `.names` in `css/style.css` for size and spacing |
 | Photo viewer, running figures | `js/main.js`, rarely needs touching |
 
 ## Making a change
