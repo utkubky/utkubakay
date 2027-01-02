@@ -380,6 +380,9 @@ h1 {
   line-height: 1.2;
   text-wrap: pretty;
 }
+.bio .say + .say {
+  margin-top: 0.8em;
+}
 .bio address {
   font-style: normal;
   font-size: 18px;
