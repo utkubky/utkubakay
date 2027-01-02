@@ -23,6 +23,7 @@ const current = page => page === here ? ' aria-current="page"' : '';
 const nameTag = isHome ? 'h1' : 'p';
 
 document.getElementById('side').innerHTML = `
+  <a class="skip" href="#${isHome ? 'opening' : here}">Skip to content</a>
   <${nameTag} class="brand"><a href="${root}index.html">Utku<br>Bakay</a><span>Photography</span></${nameTag}>
   <button class="menu-button" aria-expanded="false" aria-controls="links">Menu</button>
   <nav id="links" aria-label="Main">
@@ -42,10 +43,14 @@ document.getElementById('side').innerHTML = `
 // Phone: the Menu button opens and closes the list.
 
 const menuButton = document.querySelector('.menu-button');
-menuButton.addEventListener('click', () => {
-  const open = document.body.classList.toggle('menu-open');
+function setMenu(open) {
+  document.body.classList.toggle('menu-open', open);
   menuButton.setAttribute('aria-expanded', open);
   menuButton.textContent = open ? 'Close' : 'Menu';
+}
+menuButton.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+addEventListener('keydown', event => {
+  if (event.key === 'Escape' && document.body.classList.contains('menu-open')) { setMenu(false); menuButton.focus(); }
 });
 
 
@@ -75,6 +80,8 @@ if (!isHome) {
 if (isHome) {
   addEventListener('load', () => {
     runTo(0);
+    // Without a mouse there is nothing to point with, so don't download the photos.
+    if (!matchMedia('(hover: hover) and (min-width: 821px)').matches) return;
     const opening = document.getElementById('opening');
     const colours = document.body.style.cssText;
     const previews = projectList.map(p => {
@@ -92,11 +99,9 @@ if (isHome) {
       runTo((number + 1) / projectList.length);
     };
     const list = document.querySelector('.project-links');
-    if (matchMedia('(hover: hover) and (min-width: 821px)').matches) {
-      list.addEventListener('mouseover', e => { const a = e.target.closest('a'); if (a) show(+a.dataset.number); });
-      list.addEventListener('mouseleave', () => show(-1));
-      list.addEventListener('focusin', e => show(+e.target.dataset.number));
-      list.addEventListener('focusout', () => show(-1));
-    }
+    list.addEventListener('mouseover', e => { const a = e.target.closest('a'); if (a) show(+a.dataset.number); });
+    list.addEventListener('mouseleave', () => show(-1));
+    list.addEventListener('focusin', e => show(+e.target.dataset.number));
+    list.addEventListener('focusout', () => show(-1));
   });
 }

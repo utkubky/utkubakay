@@ -203,12 +203,40 @@ main {
 .menu-button {
   display: none;
 }
+/* For keyboard users: appears on the first press of Tab, jumps past the menu */
+#side .skip {
+  position: fixed;
+  z-index: 2;
+  top: 8px;
+  left: 8px;
+  padding: 10px 14px;
+  background: var(--fg);
+  color: var(--bg);
+}
+#side .skip:not(:focus) {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-200%);
+}
 body > footer {
   display: none;
 }
 /* About already has the large figure */
 [data-page="about"] .lane {
   opacity: 0;
+}
+/* Low laptop screens: a tighter column, so everything fits without scrolling */
+@media (max-height: 740px) and (min-width: 821px) {
+  #side {
+    gap: 12px;
+    padding: 16px 0 12px 24px;
+  }
+  .brand {
+    font-size: 36px;
+  }
+  #links {
+    gap: 14px;
+  }
 }
 @media (max-height: 640px) {
   .lane {
@@ -280,15 +308,28 @@ body > footer {
 #opening.previewing {
   background: none;
 }
-/* The collage is as wide as the space. On wide screens only empty yellow falls off the top. */
+/* The collage is as wide as the space. On low, wide screens only empty yellow falls off:
+   first above her boot, then below her skirt. On very wide screens it stops growing, so she is never cut. */
 #opening .collage {
   position: absolute;
   inset: auto 0 0;
+  max-width: 181vh;
+  max-width: 181dvh;
+  bottom: max(-3cqw, -5.4vh, min(100vh - 58cqw, 0px));
+  bottom: max(-3cqw, -5.4dvh, min(100dvh - 58cqw, 0px));
 }
 #opening .collage img {
   width: 100%;
   -webkit-mask-image: linear-gradient(transparent, #000 14%);
   mask-image: linear-gradient(transparent, #000 14%);
+}
+@media (min-aspect-ratio: 53/25) {
+  #opening .collage img {
+    -webkit-mask-image: linear-gradient(transparent, #000 14%), linear-gradient(to left, transparent, #000 5%);
+    mask-image: linear-gradient(transparent, #000 14%), linear-gradient(to left, transparent, #000 5%);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
 }
 .previewing .collage {
   visibility: hidden;
@@ -323,6 +364,9 @@ body > footer {
   }
   .home .menu-button {
     display: none;
+  }
+  .home #opening .collage {
+    bottom: 0;
   }
   .home #opening {
     order: 1;
@@ -727,6 +771,10 @@ footer :focus-visible {
 
 /* ==== Photo viewer (opens when a photo is clicked) ==== */
 
+/* The page behind stays still while the viewer is open */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
 dialog {
   border: 0;
   padding: 0;
