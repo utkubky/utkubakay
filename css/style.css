@@ -557,6 +557,10 @@ footer :focus-visible {
   align-items: end;
   padding: clamp(32px, 8vw, 120px) 0 clamp(32px, 5vw, 72px);
 }
+/* Identity has a long intro, so its title sits at the top instead of the bottom */
+#identity .head {
+  align-items: start;
+}
 .head div {
   display: grid;
   gap: 16px;
