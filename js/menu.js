@@ -2,6 +2,7 @@
 // To add, remove or reorder a project, change this list. Nothing else needs to change.
 //   page:   the file in "projects/"
 //   photo:  shown on the home page when you point at the name
+//           (phones show a small copy next to the name: images/small/, same name as the page)
 //   colour: behind that photo;  text: the colour of the column's text on top of it
 
 const projectList = [
@@ -20,6 +21,10 @@ const root = document.currentScript.dataset.root || '';
 const here = document.body.dataset.page;
 const isHome = here === 'home';
 const current = page => page === here ? ' aria-current="page"' : '';
+
+// The home page also gets each project's colours and small photo, for the list on phones.
+const projectLink = (p, i) => `<li><a href="${root}projects/${p.page}.html" data-number="${i}"${current(p.page)}`
+  + (isHome ? ` style="--row:${p.colour};--row-text:${p.text}">${p.name}<img src="images/small/${p.page}.jpg" alt="" loading="lazy">` : `>${p.name}`) + '</a></li>';
 const nameTag = isHome ? 'h1' : 'p';
 
 document.getElementById('side').innerHTML = `
@@ -28,7 +33,7 @@ document.getElementById('side').innerHTML = `
   <button class="menu-button" aria-expanded="false" aria-controls="links">Menu</button>
   <nav id="links" aria-label="Main">
     <ul class="project-links">
-      ${projectList.map((p, i) => `<li><a href="${root}projects/${p.page}.html" data-number="${i}"${current(p.page)}>${p.name}</a></li>`).join('')}
+      ${projectList.map(projectLink).join('')}
     </ul>
     <ul>
       <li><a href="${root}about.html"${current('about')}><i aria-hidden="true">→</i>About me</a></li>
@@ -59,6 +64,13 @@ addEventListener('keydown', event => {
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const lane = document.querySelector('.lane');
 const jogger = document.querySelector('.jogger');
+
+// On dark pages she gets a paper-cut outline, because her clothes are black.
+function outline() {
+  const [r, g, b] = getComputedStyle(document.body).backgroundColor.match(/\d+/g);
+  jogger.classList.toggle('cut-out', r * 0.3 + g * 0.6 + b * 0.1 < 90);
+}
+outline();
 
 function runTo(progress) {
   const x = (lane.clientWidth - jogger.clientWidth) * (1 - (calm.matches ? 0 : progress));
@@ -96,6 +108,7 @@ if (isHome) {
       previews.forEach((photo, i) => photo.classList.toggle('on', i === number));
       opening.classList.toggle('previewing', number >= 0);
       document.body.style.cssText = number < 0 ? colours : `--bg:${projectList[number].colour};--fg:${projectList[number].text}`;
+      outline();
       runTo((number + 1) / projectList.length);
     };
     const list = document.querySelector('.project-links');

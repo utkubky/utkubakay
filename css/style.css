@@ -190,6 +190,10 @@ main {
   width: auto;
   height: 100%;
 }
+.jogger.cut-out {
+  filter: drop-shadow(1.5px 0 0 var(--fg)) drop-shadow(-1.5px 0 0 var(--fg)) drop-shadow(0 1.5px 0 var(--fg))
+    drop-shadow(0 -1.5px 0 var(--fg));
+}
 .jogger img + img,
 .jogger.b img {
   visibility: hidden;
@@ -298,6 +302,11 @@ body > footer {
 
 /* ==== Home ==== */
 
+/* The small photos in the list are for phones only */
+.project-links img {
+  display: none;
+}
+
 #opening {
   position: relative;
   height: 100vh;
@@ -377,12 +386,30 @@ body > footer {
     order: 2;
     display: grid;
     gap: 28px;
-    padding: 28px var(--gut);
+    padding: 0 0 28px;
   }
-  .home .project-links a {
+  .home #links ul + ul {
+    padding: 0 var(--gut);
+  }
+  /* Each project is a strip in its own colours, with a small photo */
+  .home #links .project-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px var(--gut);
+    background: var(--row);
+    color: var(--row-text);
+    outline-offset: -4px;
     font-family: var(--big);
-    font-size: clamp(20px, 6.2vw, 40px);
+    font-size: clamp(16px, 5.1vw, 36px);
     line-height: 1.15;
+  }
+  .home .project-links img {
+    display: block;
+    flex: none;
+    width: auto;
+    height: min(23vw, 130px);
   }
   .home > footer {
     order: 3;
@@ -695,15 +722,19 @@ footer :focus-visible {
   align-items: end;
   padding: clamp(32px, 8cqw, 120px) 0 clamp(32px, 5cqw, 72px);
 }
-/* Identity has a long intro, so its title sits at the top instead of the bottom */
-#identity .head {
-  align-items: start;
-}
 .head div {
   display: grid;
   gap: 16px;
 }
-.head .lead {
+/* Identity: the rest of the text, below the first photo */
+.more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 6cqw;
+  padding: clamp(24px, 5cqw, 72px) 0;
+}
+.head .lead,
+.more .lead {
   font-size: clamp(20px, 2cqw, 28px);
   line-height: 1.3;
 }
@@ -749,6 +780,9 @@ footer :focus-visible {
 }
 @container (max-width: 640px) {
   .head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .more {
     grid-template-columns: minmax(0, 1fr);
   }
   .project h1 {

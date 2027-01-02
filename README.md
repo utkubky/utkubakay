@@ -65,4 +65,5 @@ The photo viewer picks up new photos by itself.
 1. Copy a file in `projects/`, such as `doors.html`, and rename it using lowercase letters and hyphens.
 2. Change the `<title>`, the description, the heading, text and photos. On `<body>`, change `data-page` to the file name without `.html`, and set the two colours: `--bg` is the background, `--fg` the text.
 3. In `js/menu.js`, copy a line in the list at the top and change it. The project then appears in the menu on every page.
+   For the list on phones, save a small copy of its photo (300 pixels high) in `images/small/`, with the same name as the page: `images/small/doors.jpg`.
 4. Update the "Next project" link on the project before it.
