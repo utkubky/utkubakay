@@ -5,14 +5,14 @@ const stillMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 // 1. Old links. Projects used to live at "/#street"; send those to "/projects/street.html".
 
-const projects = ['les-filles-desir', 'identity', 'portraits', 'still-life', 'street', 'cologne', 'doors', 'experiment'];
 const oldLink = location.hash.slice(1);
-if (projects.includes(oldLink) && !document.querySelector('main.project, #les-filles-desir')) {
-  location.replace('projects/' + oldLink + '.html');
+if (document.body.dataset.page === 'home') {
+  if (oldLink === 'about') location.replace('about.html');
+  if (projectList.some(p => p.page === oldLink)) location.replace('projects/' + oldLink + '.html');
 }
 
 
-// 2. Running figures on the home page.
+// 2. Large running figures on the DIZE and About pages.
 // Their position follows the scroll, and the two poses alternate like stop-motion.
 
 const tracks = [...document.querySelectorAll('.track')];
@@ -83,14 +83,16 @@ photos.forEach((button, number) => {
   });
 });
 
-document.getElementById('prev').onclick = () => step(-1);
-document.getElementById('next').onclick = () => step(1);
-document.getElementById('close').onclick = () => viewer.close();
+if (viewer) {
+  document.getElementById('prev').onclick = () => step(-1);
+  document.getElementById('next').onclick = () => step(1);
+  document.getElementById('close').onclick = () => viewer.close();
 
-viewer.addEventListener('keydown', event => {
-  const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key];
-  if (direction) { event.preventDefault(); step(direction); }
-});
+  viewer.addEventListener('keydown', event => {
+    const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key];
+    if (direction) { event.preventDefault(); step(direction); }
+  });
+}
 
 
 // 4. Protecting photos. Blocks the right-click menu and dragging on images.

@@ -6,7 +6,9 @@ Plain HTML and CSS with a little JavaScript. Nothing to install or build: change
 
 | I want to change… | Open |
 | --- | --- |
-| Home page, DIZE, project tiles, about, contact | `index.html` |
+| The column on the left: names, order, links | `js/menu.js`, the list at the top |
+| Home page | `index.html` |
+| About text, contact | `about.html` |
 | A project's text or photos | `projects/`, one file per project |
 | Colours, fonts, spacing | `css/style.css`, main colours are at the top under `:root` |
 | Photos | `images/`, one folder per project |
@@ -61,6 +63,6 @@ The photo viewer picks up new photos by itself.
 ## Adding a project
 
 1. Copy a file in `projects/`, such as `doors.html`, and rename it using lowercase letters and hyphens.
-2. Change the `<title>`, the description, the `id` on `<main>`, the heading, text and photos. `--bg` and `--fg` on `<main>` are the background and text colours.
-3. In `index.html`, copy one of the blocks inside `<div class="tiles">` and point it to the new file.
+2. Change the `<title>`, the description, the heading, text and photos. On `<body>`, change `data-page` to the file name without `.html`, and set the two colours: `--bg` is the background, `--fg` the text.
+3. In `js/menu.js`, copy a line in the list at the top and change it. The project then appears in the menu on every page.
 4. Update the "Next project" link on the project before it.

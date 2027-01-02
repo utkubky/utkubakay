@@ -7,10 +7,13 @@
 <meta name="description" content="A collection of my experiments. Images in which I explore my boundaries, play with the unconscious, and use the body as a form of expression.">
 <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+<body data-page="experiment" style="--bg:#e2ee58;--fg:#17190a">
 
-<main class="project loud" id="experiment" style="--bg:#e2ee58;--fg:#17190a">
-  <nav aria-label="Project"><a href="../index.html#work">All work</a><a href="../index.html#about">About</a></nav>
+<!-- The name and menu: change them in js/menu.js -->
+<aside id="side"></aside>
+<script src="../js/menu.js" data-root="../"></script>
+
+<main class="project loud" id="experiment">
   <div class="head">
     <h1>Experiment</h1>
     <div>
@@ -43,10 +46,10 @@
       <img src="../images/experiment/experiment-6.jpg?v=2" width="1080" height="1080" loading="lazy" alt="A face dissolved into coloured digital noise">
     </button>
   </div>
-  <p class="next"><a href="les-filles-desir.html">Next project: Les Filles Désir</a></p>
+  <p class="next"><a href="dize.html">Next project: DIZE</a></p>
 </main>
 
-<footer><span>© Utku Bakay</span><a href="#top">Back to top</a></footer>
+<footer><span>© Utku Bakay</span><a href="#side">Back to top</a></footer>
 
 <!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
 <dialog id="viewer" aria-label="Photo viewer">

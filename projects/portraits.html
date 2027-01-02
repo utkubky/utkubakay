@@ -7,10 +7,13 @@
 <meta name="description" content="A series of portraits capturing moments of personality, emotion, and presence. Light, gaze, and posture as expression.">
 <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+<body data-page="portraits" style="--bg:#ecebe8;--fg:#161616">
 
-<main class="project serif" id="portraits" style="--bg:#ecebe8;--fg:#161616">
-  <nav aria-label="Project"><a href="../index.html#work">All work</a><a href="../index.html#about">About</a></nav>
+<!-- The name and menu: change them in js/menu.js -->
+<aside id="side"></aside>
+<script src="../js/menu.js" data-root="../"></script>
+
+<main class="project serif" id="portraits">
   <div class="head">
     <h1>Portraits</h1>
     <div>
@@ -43,7 +46,7 @@
   <p class="next"><a href="still-life.html">Next project: Still Life</a></p>
 </main>
 
-<footer><span>© Utku Bakay</span><a href="#top">Back to top</a></footer>
+<footer><span>© Utku Bakay</span><a href="#side">Back to top</a></footer>
 
 <!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
 <dialog id="viewer" aria-label="Photo viewer">

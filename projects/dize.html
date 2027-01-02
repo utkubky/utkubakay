@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DIZE | Utku Bakay</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An exploration of fashion, motion, and pop-surrealism.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="dize" style="--bg:#e4641c;--fg:#101a18">
+
+<!-- The name and menu: change them in js/menu.js -->
+<aside id="side"></aside>
+<script src="../js/menu.js" data-root="../"></script>
+
+<main id="dize">
+  <div class="intro">
+    <div>
+      <h1><img src="../images/dize/dize-heading.svg" width="660" height="254" alt="DIZE"></h1>
+      <section>
+        <p class="lead">An exploration of fashion, motion, and pop-surrealism. Saturated tones, repetition, and texture as visual contrast.</p>
+        <p class="note">Fashion photography, made at LUCA School of Arts.<br>Model, styling and make-up: Dize Ünlü<br>Photography: Utku Bakay<br>Ünlü means “famous” in Turkish.</p>
+        <!-- TODO: context, 2 or 3 sentences. What you set out to do, how you built the collage, and one choice you’d want an art director to notice. -->
+      </section>
+    </div>
+    <button class="photo">
+      <img src="../images/dize/dize-2.jpg" width="1500" height="2250" loading="lazy" alt="Seen from above, she crouches in yellow gloves, chin in hand, winking at the camera">
+    </button>
+  </div>
+  <div class="pair">
+    <button class="photo">
+      <img src="../images/dize/dize-3.jpg" width="1500" height="2100" loading="lazy" alt="Standing portrait against orange, yellow-gloved hands fanned out from behind her hips">
+    </button>
+    <button class="photo">
+      <img src="../images/dize/dize-4.jpg" width="1500" height="2250" loading="lazy" alt="The same pose against a darker orange, hands hidden behind her back">
+    </button>
+  </div>
+  <button class="photo">
+    <img src="../images/dize/dize-1.jpg" width="2400" height="1600" loading="lazy" alt="Collage on yellow: a woman in platform boots lies on her front while two miniature versions of her run across her back">
+  </button>
+  <!-- The lettering: the same file repeated in three sliding rows -->
+  <div class="names grain" aria-hidden="true">
+    <div class="name-row"><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""></div>
+    <div class="name-row"><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""></div>
+    <div class="name-row"><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""><img src="../images/dize/dize-unlu.svg" width="1485" height="300" alt=""></div>
+    <div class="track"><div class="runner"><img src="../images/dize/runner-a.webp" alt=""><img src="../images/dize/runner-b.webp" alt=""></div></div>
+  </div>
+  <p class="next dize-next"><a href="les-filles-desir.html">Next project: Les Filles Désir</a></p>
+</main>
+
+<footer><span>© Utku Bakay</span><a href="#side">Back to top</a></footer>
+
+<!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
+<dialog id="viewer" aria-label="Photo viewer">
+  <div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="reel" id="reel"></div>
+</dialog>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

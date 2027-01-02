@@ -7,10 +7,13 @@
 <meta name="description" content="A combination of digital and analog photographs in which I capture the accidental, the fleeting, and the real moments of everyday life.">
 <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+<body data-page="street" style="--bg:#cbd9e6;--fg:#18212d">
 
-<main class="project loud" id="street" style="--bg:#cbd9e6;--fg:#18212d">
-  <nav aria-label="Project"><a href="../index.html#work">All work</a><a href="../index.html#about">About</a></nav>
+<!-- The name and menu: change them in js/menu.js -->
+<aside id="side"></aside>
+<script src="../js/menu.js" data-root="../"></script>
+
+<main class="project loud" id="street">
   <div class="head">
     <h1>Street</h1>
     <div>
@@ -52,7 +55,7 @@
   <p class="next"><a href="cologne.html">Next project: Reportageweek Cologne</a></p>
 </main>
 
-<footer><span>© Utku Bakay</span><a href="#top">Back to top</a></footer>
+<footer><span>© Utku Bakay</span><a href="#side">Back to top</a></footer>
 
 <!-- Photo viewer: opens when a photo is clicked. The same on every page. -->
 <dialog id="viewer" aria-label="Photo viewer">
